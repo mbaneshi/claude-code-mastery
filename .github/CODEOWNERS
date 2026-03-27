@@ -1,0 +1,12 @@
+# Default owner
+* @mbaneshi
+
+# Claude Code configs
+.claude/ @mbaneshi
+CLAUDE.md @mbaneshi
+
+# GitHub configs
+.github/ @mbaneshi
+
+# Documentation
+docs/ @mbaneshi

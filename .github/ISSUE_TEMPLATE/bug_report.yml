@@ -1,0 +1,47 @@
+name: Bug Report
+description: Report an error or inaccuracy in documentation or examples
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thank you for reporting an issue! Please fill out the form below.
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: Which section of the repository is affected?
+      options:
+        - Claude Code capabilities
+        - GitHub features
+        - Best practices
+        - Examples/configs
+        - CI/CD workflows
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What is incorrect or broken?
+      placeholder: Describe the issue...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What should be correct?
+    validations:
+      required: true
+
+  - type: input
+    id: file
+    attributes:
+      label: File path
+      description: Which file contains the issue?
+      placeholder: "e.g., docs/claude-code/skills.md"
